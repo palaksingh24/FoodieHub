@@ -115,6 +115,7 @@
         return;
       }
 
+      
       try {
         await Auth.register({ name, email, password, phone, address });
         showToast('Account created successfully!', 'success');
