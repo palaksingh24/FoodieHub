@@ -1,6 +1,6 @@
 # 🍔 FoodieHub
 
-FoodieHub is a full-stack food ordering web application where users can explore restaurants, browse food items, add items to their cart, place orders, and track their orders.
+FoodieHub is a full-stack food ordering web application where users can explore restaurants, browse food items, add items to their cart, place orders and track their orders.
 
 ## ✨ Features
 
