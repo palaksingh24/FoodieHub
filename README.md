@@ -65,7 +65,7 @@ Track Order
 
 ## 👨‍💻 Author
 
-**Praveen Kumar**
+**Palak Singh**
 
 ---
 
